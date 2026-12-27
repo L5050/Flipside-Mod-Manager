@@ -27,3 +27,5 @@ clangStdenv.mkDerivation (finalAttrs: {
         platforms = lib.platforms.unix;
     };
 })
+
+# Build with `nix-build -E 'with import <nixpkgs> {}; callPackage ./default.nix {}'`
